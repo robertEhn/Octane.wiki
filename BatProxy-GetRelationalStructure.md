@@ -1,7 +1,9 @@
 1. Title 
+
 Get Relational Structure
 
 2.0 	Description 
+
 - The relational structure information is intended to be used to allow a client to decide which columns need to be indexed in subsequent calls. Using resource "Create New Index single Field on table"
 - The return is a JSON representation of Tables and columns in the relational data structure.  
 3.0	Pre-requisite 
